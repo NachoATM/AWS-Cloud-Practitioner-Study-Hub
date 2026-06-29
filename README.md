@@ -111,17 +111,6 @@ aws-clf-c02-quiz/
 
 ---
 
-## Contribuir
-
-Si encuentras un error en alguna pregunta o quieres anadir mas contenido:
-
-1. Haz fork del repo
-2. Crea una rama (`git checkout -b fix/pregunta-42`)
-3. Haz commit de tus cambios
-4. Abre un Pull Request
-
----
-
 <p align="center">
   <sub>Hecho para estudiantes del Master UNAV — Tecnicas de Big Data</sub><br>
   <sub>El contenido esta basado en material oficial de AWS Academy y recursos de preparacion para el CLF-C02.</sub>
