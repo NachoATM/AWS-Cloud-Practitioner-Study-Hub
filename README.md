@@ -73,7 +73,7 @@ Tabla de **40+ asociaciones keyword-servicio**: si ves una palabra clave en una 
 ### Opcion 1 — GitHub Pages (online)
 Visita la app desplegada directamente:
 
-> **[nachoatm.github.io/aws-clf-c02-quiz]([https://nachoatm.github.io/aws-clf-c02-quiz](https://nachoatm.github.io/AWS-Cloud-Practitioner-Study-Hub/))**
+> **[nachoatm.github.io/AWS-Cloud-Practitioner-Study-Hub]([https://nachoatm.github.io/aws-clf-c02-quiz](https://nachoatm.github.io/AWS-Cloud-Practitioner-Study-Hub/))**
 
 ### Opcion 2 — Local
 ```bash
