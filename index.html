@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AWS CLF-C02 Study Hub</title>
+  <meta name="description" content="Aplicación interactiva para estudiar y aprobar el examen AWS Cloud Practitioner CLF-C02. 280 preguntas de práctica, simulacros de examen, teoría y flashcards.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☁️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <span class="nav-brand">AWS CLF-C02</span>
+      <button class="nav-btn active" data-page="dashboard">Dashboard</button>
+      <button class="nav-btn" data-page="practice">Practicar</button>
+      <button class="nav-btn" data-page="exam">Examen</button>
+      <button class="nav-btn" data-page="study">Estudiar</button>
+      <button class="nav-btn" data-page="reference">Referencia</button>
+      <button class="nav-btn" data-page="settings">Config</button>
+      <div class="nav-right">
+        <button class="theme-toggle" id="theme-btn" title="Cambiar tema"></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- Dashboard -->
+    <div class="page active" id="page-dashboard">
+      <div id="dashboard-content"></div>
+    </div>
+
+    <!-- Practice -->
+    <div class="page" id="page-practice">
+      <div id="practice-area"></div>
+    </div>
+
+    <!-- Exam -->
+    <div class="page" id="page-exam">
+      <div id="exam-area"></div>
+    </div>
+
+    <!-- Study -->
+    <div class="page" id="page-study">
+      <div id="study-area"></div>
+    </div>
+
+    <!-- Reference -->
+    <div class="page" id="page-reference">
+      <div id="reference-area"></div>
+    </div>
+
+    <!-- Settings -->
+    <div class="page" id="page-settings">
+      <div id="settings-area"></div>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="theory.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
