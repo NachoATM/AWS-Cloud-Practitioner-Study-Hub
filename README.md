@@ -73,12 +73,12 @@ Tabla de **40+ asociaciones keyword-servicio**: si ves una palabra clave en una 
 ### Opcion 1 — GitHub Pages (online)
 Visita la app desplegada directamente:
 
-> **[nachoatm.github.io/aws-clf-c02-quiz](https://nachoatm.github.io/aws-clf-c02-quiz)**
+> **[nachoatm.github.io/aws-clf-c02-quiz]([https://nachoatm.github.io/aws-clf-c02-quiz](https://nachoatm.github.io/AWS-Cloud-Practitioner-Study-Hub/))**
 
 ### Opcion 2 — Local
 ```bash
-git clone https://github.com/NachoATM/aws-clf-c02-quiz.git
-cd aws-clf-c02-quiz
+git clone https://github.com/NachoATM/AWS-Cloud-Practitioner-Study-Hub.git
+cd AWS-Cloud-Practitioner-Study-Hub
 open index.html
 ```
 No necesitas servidor, build ni dependencias. Es HTML + CSS + JS puro.
@@ -100,7 +100,7 @@ No necesitas servidor, build ni dependencias. Es HTML + CSS + JS puro.
 ## Estructura del proyecto
 
 ```
-aws-clf-c02-quiz/
+AWS-Cloud-Practitioner-Study-Hub/
   index.html      ← App principal
   style.css       ← Estilos (dark/light mode)
   questions.js    ← 280 preguntas con respuestas
@@ -112,6 +112,6 @@ aws-clf-c02-quiz/
 ---
 
 <p align="center">
-  <sub>Hecho para estudiantes del Master UNAV — Tecnicas de Big Data</sub><br>
+  <sub>Hecho para estudiantes que preparan el examen</sub><br>
   <sub>El contenido esta basado en material oficial de AWS Academy y recursos de preparacion para el CLF-C02.</sub>
 </p>
